@@ -1,0 +1,9 @@
+# KiCad user state and recovery files
+*.kicad_prl
+*.lck
+_autosave-*
+*-backups/
+fp-info-cache
+
+# Local analysis output
+analysis/
